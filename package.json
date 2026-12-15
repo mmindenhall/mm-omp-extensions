@@ -1,0 +1,42 @@
+{
+  "name": "omp-chat-layout",
+  "version": "0.1.0",
+  "description": "Prismantis-style prompt layouts for the oh-my-pi terminal transcript",
+  "repository": "github:mmindenhall/omp-chat-layout",
+  "type": "module",
+  "omp": {
+    "extensions": ["./index.ts"],
+    "settings": {
+      "promptStyle": {
+        "type": "enum",
+        "values": ["bubble", "framed", "wide", "bar", "chevron", "off"],
+        "default": "bubble",
+        "description": "How submitted prompts appear in the transcript. Off restores omp's native rendering."
+      },
+      "promptAlign": {
+        "type": "enum",
+        "values": ["left", "right"],
+        "default": "right",
+        "description": "Side of the label and fitted box for bubble and framed prompts."
+      },
+      "promptWidth": {
+        "type": "enum",
+        "values": ["fit", "full"],
+        "default": "fit",
+        "description": "Fit bubble and framed prompts to their text (up to 75% of the width) or span the transcript."
+      },
+      "bubbleLabels": {
+        "type": "enum",
+        "values": ["large", "small", "off"],
+        "default": "large",
+        "description": "Size of the dot beside You on bubble and framed prompts. Off hides the label."
+      },
+      "clock": {
+        "type": "enum",
+        "values": ["12h", "24h", "off"],
+        "default": "off",
+        "description": "Show the local time each prompt was sent. Older prompts also include the date."
+      }
+    }
+  }
+}
