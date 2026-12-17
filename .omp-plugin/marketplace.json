@@ -1,0 +1,26 @@
+{
+  "name": "mm-omp-extensions",
+  "owner": {
+    "name": "Mark Mindenhall",
+    "url": "https://github.com/mmindenhall"
+  },
+  "metadata": {
+    "description": "Git-backed extensions for oh-my-pi"
+  },
+  "plugins": [
+    {
+      "name": "omp-chat-layout",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Prismantis-style prompt layouts for the oh-my-pi terminal transcript",
+      "homepage": "https://github.com/mmindenhall/mm-omp-extensions/tree/main/docs/omp-chat-layout"
+    },
+    {
+      "name": "omp-keep-ask-visible",
+      "source": "./plugins/omp-keep-ask-visible",
+      "version": "0.1.0",
+      "description": "Keeps submitted Ask answers visible in Concise mode",
+      "homepage": "https://github.com/mmindenhall/mm-omp-extensions/tree/main/plugins/omp-keep-ask-visible"
+    }
+  ]
+}

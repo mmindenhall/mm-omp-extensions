@@ -2,7 +2,7 @@
   "name": "omp-chat-layout",
   "version": "0.1.0",
   "description": "Prismantis-style prompt layouts for the oh-my-pi terminal transcript",
-  "repository": "github:mmindenhall/omp-chat-layout",
+  "repository": "github:mmindenhall/mm-omp-extensions",
   "type": "module",
   "omp": {
     "extensions": ["./index.ts"],

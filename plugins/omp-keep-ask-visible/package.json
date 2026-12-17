@@ -1,0 +1,14 @@
+{
+  "name": "omp-keep-ask-visible",
+  "version": "0.1.0",
+  "description": "Keeps submitted oh-my-pi Ask answers visible in Concise mode",
+  "type": "module",
+  "keywords": [
+    "omp",
+    "oh-my-pi",
+    "extension"
+  ],
+  "omp": {
+    "extensions": ["./index.ts"]
+  }
+}
